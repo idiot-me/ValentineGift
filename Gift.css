@@ -1,0 +1,36 @@
+body{
+    background-color:#F2C1CC ;
+}
+.ribbon {
+height: 45px;
+border-radius:15px;
+max-width: 100%;
+background-color: #D9A7B2;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items:center;
+color: white;
+font-size: 30px;
+padding: 5px;
+padding-left: 30px;
+padding-right: 30px;
+margin-left: 90px;
+margin-right: 90px;
+}
+.ribbon3{
+    padding: 10px;
+}
+.ribbon3:hover {
+background-color: #B56576;
+}
+.ribbon3:active {
+background-color: #b56576b4;
+}
+.apologie{
+    text-align: center;
+    margin-top: 100px;
+} 
+.sketch{
+    width: 200px;
+}

@@ -1,0 +1,43 @@
+body{
+    background-color:#F2C1CC ;
+}
+.ribbon {
+height: 45px;
+border-radius:15px;
+max-width: 100%;
+background-color: #D9A7B2;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items:center;
+color: white;
+font-size: 30px;
+padding: 5px;
+padding-left: 30px;
+padding-right: 30px;
+margin-left: 90px;
+margin-right: 90px;
+}
+.ribbon1{
+    padding: 10px;
+}
+.ribbon1:hover {
+background-color: #B56576;
+}
+.ribbon1:active {
+background-color: #b56576b4;
+}
+.confession{
+    text-align: center;
+    margin-top: 100px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+.confession p{
+   margin-top: 50px;
+   letter-spacing: 1px;
+   font-size: 24px;
+   word-spacing: 3px;
+   font-weight: 400;
+   color:rgb(42, 2, 2);
+}
